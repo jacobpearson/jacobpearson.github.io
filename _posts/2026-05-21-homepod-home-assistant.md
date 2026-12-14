@@ -17,8 +17,8 @@ toc:
 ---
 
 <div class="callout">
-  <p><strong>Update, October 2026.</strong> If your HomePods or Apple TV have recently updated to HomePod Software 27 or tvOS 27, there's a bug that stops this setup from working.</p>
-  <a class="callout-link" href="#homepod-software-27-issue">Read about the issue and what you can do about it →</a>
+  <p><strong>Update, December 2026.</strong> Apple fixed the bug that stopped this setup working in HomePod Software 27.2 and tvOS 27.2. If yours still isn't sending data after updating, there are a couple of things to try.</p>
+  <a class="callout-link" href="#homepod-software-27-issue">What to do if it's still not working →</a>
 </div>
 
 I've struggled with this project in the past. The main guides are buried under dozens of comments, with more after — sometimes with conflicting advice. I'll try to document the best method I found in one place. If you have any issues or need clarification, [drop me a note](/contact) and I'll do my best to update it.
@@ -217,6 +217,18 @@ That's it. Temperature and humidity values are now attached to the HomePod entry
 
 ## HomePod Software 27 issue
 {: id="homepod-software-27-issue"}
+
+**Fixed in 27.2**
+
+Apple fixed this in [HomePod Software 27.2 and tvOS 27.2](https://github.com/mpatfield/homebridge-dummy/issues/483#issuecomment-6277225460). Mine has been working again since the update.
+
+If yours still isn't sending data after the update:
+
+1. Open Shortcuts on your iPhone, go into the automation and tap **Test**. That was enough to bring mine back to life.
+2. Check which device is the active hub in **Home Settings → Home Hubs & Bridges**. Turn off auto-select and pick a hub you know is on 27.2.
+3. If it still isn't working, update your iPhone too. One person in the GitHub thread only got theirs going once their phone was on iOS 27.2.
+
+The rest of this section is what I wrote in October, before the fix.
 
 **What I experienced**
 
