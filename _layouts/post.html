@@ -16,6 +16,10 @@ layout: default
       <span>{{ site.author.name }}</span>
       <div class="article-meta-divider"></div>
       <span>{{ page.date | date: "%B %Y" }}</span>
+      {% if page.last_modified_at %}
+      <div class="article-meta-divider"></div>
+      <span>Updated {{ page.last_modified_at | date: "%B %Y" }}</span>
+      {% endif %}
       <div class="article-meta-divider"></div>
       <span>{{ page.read_time | default: "5" }} min read</span>
     </div>

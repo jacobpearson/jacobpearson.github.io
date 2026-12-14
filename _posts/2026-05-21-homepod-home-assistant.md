@@ -2,6 +2,7 @@
 layout: post
 title: "Adding HomePod Mini temperature and humidity to Home Assistant"
 date: 2026-05-21
+last_modified_at: 2026-12-14
 category: How-to
 lede: "The HomePod Mini has temperature and humidity sensors, but getting them into Home Assistant takes some wiring up. This is the method that worked — documented in one place, without the comment thread archaeology."
 read_time: 12
